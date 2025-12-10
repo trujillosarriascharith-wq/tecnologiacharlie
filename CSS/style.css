@@ -83,7 +83,7 @@ header {
     gap:32px;    
 }
 .con1-card{
-   background-color: rgb(61, 169, 188);
+   background: linear-gradient(135deg, #000000, #c28eec);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -91,7 +91,7 @@ header {
     color: white;
 }
 .con2-card{
-    background-color: rgb(243, 203, 59);
+   background: linear-gradient(135deg, #000000, #f3e418);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -99,7 +99,7 @@ header {
     color: white; 
 }
 .con3-card{
-  background-color: rgba(44, 226, 80, 0.774);
+  background: linear-gradient(135deg, #000000, #50fd50);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -107,7 +107,7 @@ header {
     color: white;   
 }
 .con4-card{
-   background-color: rgba(37, 200, 245, 0.774);
+   background: linear-gradient(135deg, #000000, #2dc8f7);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -212,6 +212,8 @@ font-size: 24px;
 .productos-section{
      background-color :#dad6ed;
      padding: 64px 5%;
+    max-width: 1500px;
+    margin: 0 auto; 
 }
 .productos-card{
     background-color: rgb(255, 255, 255);
