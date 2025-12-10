@@ -9,7 +9,7 @@ body{
     color: #333;
 }
 header {
-    background-color: #678cf0;
+    background-color: #f5a977;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     position: sticky;
     z-index: 1000;
@@ -44,7 +44,7 @@ header {
 }
 .hero{
     background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
-    url("https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dGVjbm9sb2dpYXxlbnwwfHwwfHx8MA%3D%3D")center/cover;
+    url("https://images.unsplash.com/photo-1540905866768-8784562bfc61?q=80&w=921&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")center/cover;
  height:800px;
    display: flex;
    align-items: center;
@@ -60,7 +60,7 @@ header {
     margin-bottom: 32px;
 }
 .cta-button{
-    background-color: #4b77ef;
+    background-color: #f8d255;
     padding: 16px 50px;
     border: none;
     border-radius: 20px;
@@ -69,7 +69,7 @@ header {
     color: white;
 }
 .cta-button:hover{
-    background-color: #1442c3;
+    background-color: #c39414;
 }
 .contenido-section{
    background-color :whitesmoke;
@@ -83,7 +83,7 @@ header {
     gap:32px;    
 }
 .con1-card{
-   background: linear-gradient(135deg, #000000, #c28eec);
+   background: linear-gradient(135deg, #000000, #fdcb60);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -115,7 +115,7 @@ header {
     color: white;  
 }
 .selec{
-    background-color: rgb(98, 106, 253);
+    background-color: rgb(238, 158, 92);
      height:800px;
    display: flex;
    align-items: center;
@@ -139,7 +139,7 @@ header {
     border-radius: 5px;
     cursor: pointer;
     transition: background-color 0.3s ease;
-    color: rgb(103, 122, 230);
+    color: rgb(207, 230, 103);
 }
 .productos-section{
     padding: 64px 5%;
@@ -150,7 +150,7 @@ header {
      text-align: center;
     font-size: 40px;
     margin-bottom: 48px;
-    color: #0e0ef3;
+    color: #f5b132;
 }
 .productos-grid{
      display: grid;
@@ -196,7 +196,7 @@ font-size: 24px;
 .order-btn{
    width: 100%;
     padding: 12px;
-    background-color: #4e7ff9;
+    background-color: #eeb436;
     color: white;
     border: none;
     border-radius: 5px;
@@ -206,11 +206,11 @@ font-size: 24px;
     transition: background-color 0.3s ease; 
 }
 .order-btn:hover{
-    background-color: #0d0775;
+    background-color: #df710a;
     padding: 12px 5%; 
 }
 .productos-section{
-     background-color :#dad6ed;
+     background-color :#ffeac2;
      padding: 64px 5%;
     max-width: 1500px;
     margin: 0 auto; 
@@ -223,7 +223,7 @@ font-size: 24px;
     box-shadow: 0 5px 25px rgba(18, 1,1 ,0.1);
 }
 .productos-card h3{
-    color: #0b3ef4;
+    color: #030302;
     font-size: 24px;
     margin-bottom: 16px;
 }
@@ -246,6 +246,9 @@ font-size: 24px;
     text-align: center;
     padding-top: 32px;
     border-top: 1px solid #cf3dab;
+}
+footer{
+  background: linear-gradient(135deg, #252524, #161109);
 }
 /*RESPONSIVE*/
 /*Pantallas menores a 768px */
